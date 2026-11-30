@@ -316,6 +316,175 @@ button[style*="aspect-ratio: 1 / 1; border: none; border-radius: 22px"]{max-widt
 .p3_0{background-image:url(assets/p/3-0.webp)}
 .p3_1{background-image:url(assets/p/3-1.webp)}
 .p3_2{background-image:url(assets/p/3-2.webp)}
+/* ================= ROMEO world ================= */
+.rm{--r:#D7262B;--r2:#A3141B;--g:#E8B21A;--g2:#F6D77A;--it:#138A43;--cr:#FBF7F0;--ink:#1E1414;--mut:#7A6E68;--ln:#EADFD3;
+  position:relative;width:100%;height:100vh;height:100dvh;display:flex;flex-direction:column;background:var(--cr);color:var(--ink);overflow:hidden;
+  font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;letter-spacing:-0.005em}
+.rm *{box-sizing:border-box}
+.rm button{font-family:inherit;cursor:pointer}
+.rm-lat,.rm-lat-s,.rm-eyebrow,.rm-pd-tag,.rm-story-badge b,.rm-story-badge span{font-family:'Playfair Display',Georgia,serif;direction:ltr}
+.rm-wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 32px}
+.rm-flag{display:flex;height:4px;flex:none}.rm-flag i{flex:1}.rm-flag i:nth-child(1){background:var(--it)}.rm-flag i:nth-child(2){background:#fff}.rm-flag i:nth-child(3){background:var(--r)}
+.rm-flag-s{height:5px;width:120px;border-radius:3px;overflow:hidden;margin-top:10px}
+/* header */
+.rm-head{flex:none;background:rgba(251,247,240,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln);position:relative;z-index:10}
+.rm-head-in{height:72px;display:flex;align-items:center;gap:20px}
+.rm-back{flex:none;display:flex;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--ln);background:#fff;color:var(--ink);font-size:12px;font-weight:600}
+.rm-back:hover{border-color:var(--ink)}
+.rm-logo{flex:none;border:none;background:none;padding:0;display:flex}.rm-logo img{height:50px;width:auto;display:block}
+.rm-nav{flex:1;min-width:0;display:flex;justify-content:center;gap:4px;overflow-x:auto;scrollbar-width:none}.rm-nav::-webkit-scrollbar{display:none}
+.rm-nav button{flex:none;height:38px;padding:0 14px;border:none;border-radius:19px;background:none;color:var(--ink);font-size:13.5px;font-weight:600;white-space:nowrap}
+.rm-nav button:hover{background:#fff;color:var(--r)}
+.rm-cart{flex:none;position:relative;width:44px;height:44px;border-radius:22px;border:none;background:var(--r);color:#fff;display:flex;align-items:center;justify-content:center}
+.rm-cart-n{position:absolute;top:-4px;left:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--g);color:var(--ink);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid var(--cr)}
+.rm-main{flex:1;min-height:0;overflow-y:auto;scroll-behavior:smooth;scrollbar-width:thin}
+/* buttons */
+.rm-btn{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 24px;border-radius:23px;font-size:14px;font-weight:700;text-decoration:none;border:1.5px solid transparent;transition:transform .2s,background .2s,color .2s}
+.rm-btn:hover{transform:translateY(-1px)}
+.rm-btn-w{background:#fff;color:var(--r2)}
+.rm-btn-o{background:transparent;color:inherit;border-color:currentColor}
+.rm-btn-r{background:var(--r);color:#fff}.rm-btn-r:hover{background:var(--r2)}
+.rm-btn-d{background:var(--ink);color:#fff}
+.rm-grow{flex:1}
+/* hero */
+.rm-hero{position:relative;background:radial-gradient(120% 140% at 85% 10%,#E8343A 0%,var(--r) 38%,var(--r2) 100%);color:#fff;overflow:hidden}
+.rm-hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.04) 0 2px,transparent 2px 22px);pointer-events:none}
+.rm-hero:after{content:"ROMEO";position:absolute;left:-20px;bottom:-60px;font-family:'Playfair Display',Georgia,serif;font-size:260px;font-weight:800;color:rgba(255,255,255,.06);letter-spacing:-.02em;pointer-events:none;direction:ltr}
+.rm-hero-in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:56px;padding-bottom:64px}
+.rm-kicker{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);font-size:13px;font-weight:600}
+.rm-h1{margin:18px 0 10px;display:flex;flex-direction:column;line-height:1}
+.rm-lat{font-size:84px;font-weight:800;letter-spacing:.02em;text-shadow:0 6px 30px rgba(0,0,0,.18)}
+.rm-h1-ar{font-size:30px;font-weight:700;margin-top:6px;color:var(--g2)}
+.rm-lead{margin:0 0 26px;font-size:16px;line-height:1.9;max-width:520px;color:rgba(255,255,255,.88)}
+.rm-cta{display:flex;flex-wrap:wrap;gap:12px}
+.rm-stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18)}
+.rm-stats span{display:flex;flex-direction:column;font-size:12px;color:rgba(255,255,255,.75)}
+.rm-stats b{font-size:22px;color:#fff;font-weight:700}
+.rm-show{position:relative;height:380px}
+.rm-show-c{position:absolute;display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 16px 14px;border-radius:24px;background:#fff;color:var(--ink);border:2px solid var(--g2);box-shadow:0 24px 50px rgba(60,0,0,.28);text-align:center;transition:transform .3s}
+.rm-show-c:hover{transform:translateY(-6px) rotate(0deg)!important}
+.rm-show-c .pimg{display:block;width:100%;aspect-ratio:1/1;mix-blend-mode:normal}
+.rm-show-n{font-size:12.5px;font-weight:600;line-height:1.4;max-height:35px;overflow:hidden}
+.rm-show-p{font-size:14px;color:var(--r)}
+.rm-show-c.s0{width:250px;left:50%;top:6px;transform:translateX(-50%);z-index:3}
+.rm-show-c.s1{width:180px;right:0;top:120px;transform:rotate(6deg);z-index:2}
+.rm-show-c.s2{width:180px;left:0;top:140px;transform:rotate(-6deg);z-index:1}
+/* why */
+.rm-why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:-34px;position:relative;z-index:2}
+.rm-why-c{display:flex;flex-direction:column;gap:6px;padding:20px;border-radius:18px;background:#fff;border:1px solid var(--ln);box-shadow:0 10px 30px rgba(60,20,0,.06)}
+.rm-why-c b{font-size:15px}.rm-why-c span{font-size:12.5px;line-height:1.7;color:var(--mut)}
+.rm-why-i{width:44px;height:44px;border-radius:14px;background:#FDECEC;color:var(--r);display:flex;align-items:center;justify-content:center;flex:none}
+/* section heads */
+.rm-block{padding-top:64px}
+.rm-sec-h{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;margin-bottom:26px}
+.rm-sec-h-l{align-items:flex-start;text-align:right}
+.rm-sec-h h2{margin:0;font-size:30px;font-weight:700;letter-spacing:-.01em}
+.rm-sec-h p{margin:6px 0 0;font-size:14px;color:var(--mut)}
+.rm-sec-row{flex-direction:row;align-items:flex-end;justify-content:space-between;text-align:right;padding-bottom:16px;border-bottom:1px solid var(--ln)}
+.rm-eyebrow{font-size:13px;font-weight:700;letter-spacing:.28em;color:var(--r)}
+.rm-eyebrow-g{color:var(--g)}
+.rm-count{font-size:13px;color:var(--mut);white-space:nowrap}
+/* collections */
+.rm-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.rm-col{display:flex;align-items:center;gap:14px;padding:14px;border-radius:20px;border:1px solid var(--ln);background:#fff;color:var(--ink);text-align:right;transition:border-color .2s,box-shadow .25s,transform .25s}
+.rm-col:hover{border-color:var(--r);box-shadow:0 14px 34px rgba(180,20,20,.12);transform:translateY(-3px)}
+.rm-col-ph{flex:none;width:92px;height:92px;border-radius:16px;background:var(--cr);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.rm-col-ph .pimg{display:block;width:86%;height:86%;mix-blend-mode:normal}
+.rm-col-t{display:flex;flex-direction:column;gap:2px;min-width:0}
+.rm-lat-s{font-size:12px;font-weight:700;letter-spacing:.22em;color:var(--r)}
+.rm-col-t b{font-size:17px}.rm-col-t span{font-size:12px;color:var(--mut)}.rm-col-t i{font-style:normal;font-size:11px;color:var(--it);font-weight:600;margin-top:4px}
+/* picks band */
+.rm-picks{margin-top:64px;padding:56px 0;background:linear-gradient(180deg,#fff 0%,#FFF6EC 100%);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+/* cards */
+.rm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.rm-card{position:relative;display:flex;flex-direction:column;border-radius:20px;background:#fff;border:1px solid var(--ln);overflow:hidden;transition:box-shadow .25s,transform .25s,border-color .25s}
+.rm-card:hover{box-shadow:0 18px 40px rgba(120,20,10,.12);transform:translateY(-3px);border-color:#E3CFC0}
+.rm-card-hit{position:absolute;inset:0;z-index:1;border:none;background:transparent;padding:0}
+.rm-card-ph{position:relative;aspect-ratio:1/0.86;background:#fff;display:flex;align-items:center;justify-content:center;padding:16px;border-bottom:1px solid #F4ECE3}
+.rm-card-ph .pimg{display:block;width:100%;height:100%;mix-blend-mode:normal;transition:transform .4s}
+.rm-card:hover .rm-card-ph .pimg{transform:scale(1.05)}
+.rm-noph{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%;height:100%;justify-content:center;border-radius:14px;background:radial-gradient(circle at 50% 40%,#FFF3E6,#FBE7D8);color:var(--mut);font-size:12px;font-weight:600}
+.rm-disc{position:absolute;top:12px;right:12px;padding:3px 9px;border-radius:999px;background:var(--r);color:#fff;font-size:11px;font-weight:700;direction:ltr}
+.rm-soon{position:absolute;top:12px;left:12px;padding:3px 9px;border-radius:999px;background:var(--ink);color:var(--g2);font-size:11px;font-weight:700}
+.rm-card.oos .rm-card-ph .pimg{filter:grayscale(.8);opacity:.6}
+.rm-card-b{flex:1;display:flex;flex-direction:column;gap:3px;padding:12px 14px 14px}
+.rm-card-cat{font-size:11px;color:var(--r);font-weight:600}
+.rm-card-n{font-size:13.5px;font-weight:600;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:40px}
+.rm-card-sku{font-size:10.5px;color:#A79B94;direction:ltr;text-align:right;letter-spacing:.04em}
+.rm-card-f{margin-top:auto;padding-top:8px;display:flex;align-items:flex-end;justify-content:space-between;gap:8px}
+.rm-card-pr{display:flex;flex-direction:column}.rm-card-pr s{font-size:11px;color:#A79B94}.rm-card-pr b{font-size:16px;color:var(--ink)}
+.rm-add{position:relative;z-index:2;flex:none;width:38px;height:38px;border-radius:19px;border:none;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;transition:background .2s,transform .2s}
+.rm-add:hover{background:var(--r);transform:rotate(90deg)}
+/* story */
+.rm-story{margin-top:72px;background:#1E1414;color:#F5EDE6;padding:64px 0}
+.rm-story-in{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:center}
+.rm-story h2{margin:6px 0 14px;font-size:32px}
+.rm-story p{margin:0;font-size:15px;line-height:2;color:#D8CCC3;white-space:pre-line}
+.rm-story-badge{justify-self:center;display:flex;flex-direction:column;align-items:center;padding:30px 44px;border-radius:24px;border:1px solid rgba(232,178,26,.35);background:radial-gradient(circle at 50% 0%,rgba(232,178,26,.14),transparent 70%)}
+.rm-story-badge b{font-size:44px;color:var(--r);letter-spacing:.06em;line-height:1.1}
+.rm-story-badge span{font-size:13px;letter-spacing:.5em;color:#F5EDE6}
+/* warranty */
+.rm-war-c{display:flex;align-items:center;gap:18px;padding:24px 28px;border-radius:22px;background:#fff;border:1px solid var(--ln)}
+.rm-war-c>div{flex:1;display:flex;flex-direction:column;gap:4px}.rm-war-c b{font-size:17px}.rm-war-c span{font-size:13px;color:var(--mut);line-height:1.7}
+/* faq */
+.rm-faq{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.rm-faq details{border:1px solid var(--ln);border-radius:16px;background:#fff;padding:0 20px}
+.rm-faq summary{cursor:pointer;list-style:none;padding:18px 0;font-size:15px;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+.rm-faq summary::-webkit-details-marker{display:none}
+.rm-faq summary:after{content:"+";font-size:22px;color:var(--r);transition:transform .2s}
+.rm-faq details[open] summary:after{transform:rotate(45deg)}
+.rm-faq p{margin:0 0 18px;font-size:14px;line-height:1.9;color:var(--mut)}
+/* footer */
+.rm-foot{margin-top:72px;background:#fff;border-top:1px solid var(--ln)}
+.rm-foot-in{display:flex;align-items:center;gap:20px;padding-top:28px;padding-bottom:28px}
+.rm-foot-in img{height:56px}.rm-foot-in span{flex:1;font-size:13px;color:var(--mut)}
+.rm-foot .rm-btn-o{color:var(--ink);height:40px;font-size:13px}
+/* product sheet */
+.rm-ov{position:absolute;inset:0;z-index:40;background:rgba(30,10,10,.55);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;padding:28px}
+.rm-pd{position:relative;width:100%;max-width:920px;max-height:90vh;overflow-y:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);border-radius:28px;background:var(--cr);box-shadow:0 40px 90px rgba(0,0,0,.35);animation:rmIn .3s ease}
+@keyframes rmIn{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+.rm-x{position:absolute;top:14px;left:14px;z-index:3;width:40px;height:40px;border-radius:20px;border:none;background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.rm-pd-ph{position:relative;background:#fff;display:flex;align-items:center;justify-content:center;padding:34px;min-height:380px;border-left:1px solid var(--ln)}
+.rm-pd-ph .pimg{display:block;width:100%;aspect-ratio:1/1;mix-blend-mode:normal}
+.rm-pd-ph .rm-noph{min-height:300px;font-size:14px}
+.rm-pd-tag{position:absolute;bottom:16px;right:18px;font-size:11px;font-weight:700;letter-spacing:.3em;color:var(--r)}
+.rm-pd-in{padding:34px 30px;display:flex;flex-direction:column;gap:10px}
+.rm-pd-cat{font-size:12px;font-weight:700;color:var(--r)}
+.rm-pd-in h3{margin:0;font-size:22px;line-height:1.5}
+.rm-pd-sku{font-size:12px;color:var(--mut)}.rm-pd-sku b{direction:ltr;display:inline-block;color:var(--ink);letter-spacing:.04em}
+.rm-pd-pr{display:flex;align-items:baseline;gap:10px;margin-top:4px}.rm-pd-pr b{font-size:28px;color:var(--r)}.rm-pd-pr s{font-size:14px;color:#A79B94}
+.rm-pd-st{font-size:13px;font-weight:600}.rm-pd-st.ok{color:var(--it)}.rm-pd-st.no{color:var(--mut)}
+.rm-pd-sp{margin:6px 0;padding:14px 16px;border-radius:14px;background:#fff;border:1px solid var(--ln);list-style:none;display:flex;flex-direction:column;gap:7px;font-size:13px;line-height:1.7;max-height:200px;overflow-y:auto}
+.rm-pd-sp li{padding-right:16px;position:relative}.rm-pd-sp li:before{content:"";position:absolute;right:0;top:10px;width:6px;height:6px;border-radius:3px;background:var(--g)}
+.rm-pd-buy{display:flex;gap:10px;align-items:center;margin-top:6px}
+.rm-qty{flex:none;display:flex;align-items:center;height:46px;border-radius:23px;border:1.5px solid var(--ln);background:#fff}
+.rm-qty button{width:40px;height:44px;border:none;background:none;font-size:18px;color:var(--ink)}.rm-qty span{min-width:20px;text-align:center;font-weight:700}
+.rm-pd-note{font-size:12px;color:var(--mut);margin-top:6px}
+.rm-toast{position:absolute;z-index:60;left:50%;transform:translateX(-50%);bottom:28px;padding:12px 20px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;font-weight:600;box-shadow:0 10px 28px rgba(0,0,0,.25);white-space:nowrap}
+/* reveal on scroll */
+@supports (animation-timeline: view()){.rm-card,.rm-col,.rm-why-c,.rm-sec-h{animation:rmRise linear both;animation-timeline:view();animation-range:entry 0% entry 30%}}
+@keyframes rmRise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.rm *{animation:none!important;transition:none!important}.rm-main{scroll-behavior:auto}}
+/* tablet / phone */
+@media (max-width:980px){.rm-hero-in{grid-template-columns:1fr}.rm-show{height:320px}.rm-why{grid-template-columns:repeat(2,minmax(0,1fr))}.rm-story-in{grid-template-columns:1fr}.rm-pd{grid-template-columns:1fr}.rm-pd-ph{border-left:none;border-bottom:1px solid var(--ln);min-height:0}}
+@media (max-width:640px){
+ .rm-wrap{padding:0 16px}.rm-head-in{height:auto;gap:8px 10px;flex-wrap:wrap;padding-top:8px;padding-bottom:6px}.rm-logo img{height:38px}.rm-nav{order:3;flex-basis:100%;justify-content:flex-start;margin:0 -16px;padding:0 12px}.rm-nav button{height:32px;font-size:12.5px;padding:0 11px;background:#fff;border:1px solid var(--ln)}.rm-back-t{display:none}.rm-back{width:36px;padding:0;justify-content:center}
+ .rm-head-in{justify-content:space-between}
+ .rm-hero-in{padding-top:28px;padding-bottom:44px;gap:20px}.rm-lat{font-size:54px}.rm-h1-ar{font-size:22px}.rm-lead{font-size:14px}
+ .rm-hero:after{font-size:150px}
+ .rm-show{height:250px}.rm-show-c.s0{width:170px}.rm-show-c.s1,.rm-show-c.s2{width:124px;top:96px}
+ .rm-stats{gap:18px}.rm-stats b{font-size:18px}
+ .rm-why{gap:10px;margin-top:-24px}.rm-why-c{padding:14px}
+ .rm-block{padding-top:44px}.rm-sec-h h2{font-size:23px}
+ .rm-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .rm-card-ph{padding:10px}.rm-card-b{padding:10px}.rm-card-n{font-size:12.5px}.rm-card-pr b{font-size:14px}.rm-add{width:34px;height:34px}
+ .rm-cols{grid-template-columns:1fr}
+ .rm-war-c{flex-direction:column;align-items:flex-start}
+ .rm-foot-in{flex-direction:column;text-align:center}
+ .rm-ov{padding:0;align-items:flex-end}.rm-pd{max-height:92vh;border-radius:24px 24px 0 0}
+ .rm-pd-in{padding:22px 18px 26px}.rm-pd-ph{padding:20px}
+ .rm-toast{white-space:normal;width:calc(100% - 32px);text-align:center;border-radius:14px}
+}
 </style>
 <script src="./support.js"></script>
 </head>
@@ -323,7 +492,7 @@ button[style*="aspect-ratio: 1 / 1; border: none; border-radius: 22px"]{max-widt
 <x-dc>
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Playfair+Display:wght@700;800&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0}
 a{color:#000}a:hover{color:#60646c}
@@ -3714,10 +3883,314 @@ html,body{height:100%}
   </nav>
 </div>
 </sc-if>
+<sc-if value="{{rmView}}" hint-placeholder-val="{{false}}">
+<div dir="rtl" class="rm">
+  <div class="rm-flag" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <!-- Romeo header -->
+  <header class="rm-head">
+    <div class="rm-wrap rm-head-in">
+      <button onClick="{{rmBack}}" class="rm-back" aria-label="الرجوع إلى متجر نسيم البصرة">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg>
+        <span class="rm-back-t">نسيم البصرة</span>
+      </button>
+      <button onClick="{{rmTop}}" class="rm-logo" aria-label="روميو — الصفحة الرئيسية">
+        <img src="assets/romeo-logo.png" alt="Romeo Italy">
+      </button>
+      <nav class="rm-nav" aria-label="أقسام روميو">
+        <sc-for list="{{rmSecs}}" as="sn" hint-placeholder-count="5">
+          <button onClick="{{sn.jump}}">{{sn.name}}</button>
+        </sc-for>
+      </nav>
+      <button onClick="{{goCart}}" class="rm-cart" aria-label="السلة">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"></circle><circle cx="18" cy="20" r="1.4"></circle><path d="M2.5 3h2.6l2.4 12.2a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.2L21 7H6.2"></path></svg>
+        <span class="rm-cart-n">{{cartCount}}</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="rm-main" data-scroll="main">
+
+    <!-- hero -->
+    <section class="rm-hero">
+      <div class="rm-wrap rm-hero-in">
+        <div class="rm-hero-txt">
+          <span class="rm-kicker">
+            <svg width="18" height="14" viewBox="0 0 36 28" aria-hidden="true"><path d="M3 24 1 6l9 8 8-13 8 13 9-8-2 18z" fill="#F2C230" stroke="#B8860B" stroke-width="1.2" stroke-linejoin="round"></path></svg>
+            {{rm.tag}}
+          </span>
+          <h1 class="rm-h1"><span class="rm-lat">ROMEO</span><span class="rm-h1-ar">{{rm.title}}</span></h1>
+          <p class="rm-lead">{{rm.heroSub}}</p>
+          <div class="rm-cta">
+            <button onClick="{{rmShop}}" class="rm-btn rm-btn-w">تسوّق روميو</button>
+            <button onClick="{{rmStoryGo}}" class="rm-btn rm-btn-o">قصة روميو</button>
+          </div>
+          <div class="rm-stats">
+            <sc-for list="{{rmStats}}" as="st" hint-placeholder-count="3">
+              <span><b>{{st.v}}</b>{{st.t}}</span>
+            </sc-for>
+          </div>
+        </div>
+        <div class="rm-show">
+          <sc-for list="{{rmShow}}" as="sh" hint-placeholder-count="3">
+            <button onClick="{{sh.open}}" class="rm-show-c {{sh.cls}}" aria-label="{{sh.name}}">
+              <span class="pimg {{sh.shc}}" style="background-position: {{sh.pos}}"></span>
+              <span class="rm-show-n">{{sh.name}}</span>
+              <b class="rm-show-p">{{sh.price}}</b>
+            </button>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+
+    <!-- why romeo -->
+    <section class="rm-wrap rm-why">
+      <sc-for list="{{rmWhy}}" as="w" hint-placeholder-count="4">
+        <div class="rm-why-c">
+          <span class="rm-why-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{w.d}}"></path></svg></span>
+          <b>{{w.t}}</b>
+          <span>{{w.s}}</span>
+        </div>
+      </sc-for>
+    </section>
+
+    <!-- collections -->
+    <section class="rm-wrap rm-block">
+      <div class="rm-sec-h">
+        <span class="rm-eyebrow">COLLEZIONI</span>
+        <h2>مجموعات روميو</h2>
+      </div>
+      <div class="rm-cols">
+        <sc-for list="{{rmSecs}}" as="cs" hint-placeholder-count="6">
+          <button onClick="{{cs.jump}}" class="rm-col">
+            <span class="rm-col-ph">
+              <sc-if value="{{cs.hasCover}}" hint-placeholder-val="{{true}}"><span class="pimg {{cs.shc}}" style="background-position: {{cs.pos}}"></span></sc-if>
+              <sc-if value="{{cs.noCover}}" hint-placeholder-val="{{false}}"><svg width="54" height="42" viewBox="0 0 36 28" aria-hidden="true"><path d="M3 24 1 6l9 8 8-13 8 13 9-8-2 18z" fill="#F2C230" stroke="#B8860B" stroke-width="1" stroke-linejoin="round"></path></svg></sc-if>
+            </span>
+            <span class="rm-col-t">
+              <span class="rm-lat-s">{{cs.lat}}</span>
+              <b>{{cs.name}}</b>
+              <span>{{cs.sub}}</span>
+              <i>{{cs.count}}</i>
+            </span>
+          </button>
+        </sc-for>
+      </div>
+    </section>
+
+    <!-- picks -->
+    <sc-if value="{{rmHasFeat}}" hint-placeholder-val="{{true}}">
+      <section class="rm-picks">
+        <div class="rm-wrap">
+          <div class="rm-sec-h rm-sec-h-l">
+            <span class="rm-eyebrow">SCELTI PER TE</span>
+            <h2>مختارات روميو</h2>
+          </div>
+          <div class="rm-grid">
+            <sc-for list="{{rmFeat}}" as="c" hint-placeholder-count="4">
+              <div class="rm-card {{c.cls}}">
+                <button onClick="{{c.open}}" class="rm-card-hit" aria-label="{{c.name}}"></button>
+                <div class="rm-card-ph">
+                  <sc-if value="{{c.hasPhoto}}" hint-placeholder-val="{{true}}"><span class="pimg {{c.shc}}" style="background-position: {{c.pos}}"></span></sc-if>
+                  <sc-if value="{{c.noPhoto}}" hint-placeholder-val="{{false}}"><span class="rm-noph"><svg width="40" height="31" viewBox="0 0 36 28" aria-hidden="true"><path d="M3 24 1 6l9 8 8-13 8 13 9-8-2 18z" fill="#F2C230" stroke="#B8860B" stroke-width="1" stroke-linejoin="round"></path></svg><span>{{c.cat}}</span></span></sc-if>
+                  <sc-if value="{{c.showDisc}}" hint-placeholder-val="{{false}}"><span class="rm-disc">{{c.disc}}</span></sc-if>
+                  <sc-if value="{{c.oos}}" hint-placeholder-val="{{false}}"><span class="rm-soon">يتوفر قريبًا</span></sc-if>
+                </div>
+                <div class="rm-card-b">
+                  <span class="rm-card-cat">{{c.cat}}</span>
+                  <span class="rm-card-n">{{c.name}}</span>
+                  <sc-if value="{{c.hasSku}}" hint-placeholder-val="{{true}}"><span class="rm-card-sku">{{c.sku}}</span></sc-if>
+                  <div class="rm-card-f">
+                    <div class="rm-card-pr">
+                      <sc-if value="{{c.showOld}}" hint-placeholder-val="{{false}}"><s>{{c.old}}</s></sc-if>
+                      <b>{{c.price}}</b>
+                    </div>
+                    <sc-if value="{{c.inStock}}" hint-placeholder-val="{{true}}">
+                      <button onClick="{{c.add}}" class="rm-add" aria-label="أضف إلى السلة" title="أضف إلى السلة"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button>
+                    </sc-if>
+                  </div>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- every collection -->
+    <sc-for list="{{rmSecs}}" as="sec" hint-placeholder-count="2">
+      <section id="{{sec.id}}" class="rm-wrap rm-block rm-sec">
+        <div class="rm-sec-h rm-sec-row">
+          <div>
+            <span class="rm-eyebrow">{{sec.lat}}</span>
+            <h2>{{sec.name}}</h2>
+            <p>{{sec.sub}}</p>
+          </div>
+          <span class="rm-count">{{sec.count}}</span>
+        </div>
+        <div class="rm-grid">
+          <sc-for list="{{sec.items}}" as="c" hint-placeholder-count="4">
+              <div class="rm-card {{c.cls}}">
+                <button onClick="{{c.open}}" class="rm-card-hit" aria-label="{{c.name}}"></button>
+                <div class="rm-card-ph">
+                  <sc-if value="{{c.hasPhoto}}" hint-placeholder-val="{{true}}"><span class="pimg {{c.shc}}" style="background-position: {{c.pos}}"></span></sc-if>
+                  <sc-if value="{{c.noPhoto}}" hint-placeholder-val="{{false}}"><span class="rm-noph"><svg width="40" height="31" viewBox="0 0 36 28" aria-hidden="true"><path d="M3 24 1 6l9 8 8-13 8 13 9-8-2 18z" fill="#F2C230" stroke="#B8860B" stroke-width="1" stroke-linejoin="round"></path></svg><span>{{c.cat}}</span></span></sc-if>
+                  <sc-if value="{{c.showDisc}}" hint-placeholder-val="{{false}}"><span class="rm-disc">{{c.disc}}</span></sc-if>
+                  <sc-if value="{{c.oos}}" hint-placeholder-val="{{false}}"><span class="rm-soon">يتوفر قريبًا</span></sc-if>
+                </div>
+                <div class="rm-card-b">
+                  <span class="rm-card-cat">{{c.cat}}</span>
+                  <span class="rm-card-n">{{c.name}}</span>
+                  <sc-if value="{{c.hasSku}}" hint-placeholder-val="{{true}}"><span class="rm-card-sku">{{c.sku}}</span></sc-if>
+                  <div class="rm-card-f">
+                    <div class="rm-card-pr">
+                      <sc-if value="{{c.showOld}}" hint-placeholder-val="{{false}}"><s>{{c.old}}</s></sc-if>
+                      <b>{{c.price}}</b>
+                    </div>
+                    <sc-if value="{{c.inStock}}" hint-placeholder-val="{{true}}">
+                      <button onClick="{{c.add}}" class="rm-add" aria-label="أضف إلى السلة" title="أضف إلى السلة"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button>
+                    </sc-if>
+                  </div>
+                </div>
+              </div>
+          </sc-for>
+        </div>
+      </section>
+    </sc-for>
+
+    <!-- story -->
+    <section id="rm-story" class="rm-story">
+      <div class="rm-wrap rm-story-in">
+        <div>
+          <span class="rm-eyebrow rm-eyebrow-g">LA STORIA</span>
+          <h2>قصة روميو</h2>
+          <p>{{rm.story}}</p>
+        </div>
+        <div class="rm-story-badge">
+          <svg width="64" height="50" viewBox="0 0 36 28" aria-hidden="true"><path d="M3 24 1 6l9 8 8-13 8 13 9-8-2 18z" fill="#F2C230" stroke="#B8860B" stroke-width="1" stroke-linejoin="round"></path></svg>
+          <b>ROMEO</b>
+          <span>ITALY</span>
+          <div class="rm-flag rm-flag-s" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- warranty -->
+    <section class="rm-wrap rm-block rm-war">
+      <div class="rm-war-c">
+        <span class="rm-why-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM8.5 12l2.5 2.5 4.5-5"></path></svg></span>
+        <div>
+          <b>{{rm.warranty}}</b>
+          <span>سجّل جهازك بعد الشراء حتى يفعّل الضمان، وأي صيانة نوصلك بمركز روميو المعتمد.</span>
+        </div>
+        <a href="{{rmWarLink}}" target="_blank" rel="noopener noreferrer" class="rm-btn rm-btn-r">سجّل الضمان على واتساب</a>
+      </div>
+    </section>
+
+    <!-- faq -->
+    <section class="rm-wrap rm-block">
+      <div class="rm-sec-h"><span class="rm-eyebrow">DOMANDE</span><h2>أسئلة شائعة</h2></div>
+      <div class="rm-faq">
+        <sc-for list="{{rmFaq}}" as="fq" hint-placeholder-count="4">
+          <details><summary>{{fq.q}}</summary><p>{{fq.a}}</p></details>
+        </sc-for>
+      </div>
+    </section>
+
+    <footer class="rm-foot">
+      <div class="rm-wrap rm-foot-in">
+        <img src="assets/romeo-logo.png" alt="Romeo Italy">
+        <span>روميو علامة تجارية حصرية لدى شركة نسيم البصرة الذهبية — البصرة، العراق</span>
+        <button onClick="{{rmBack}}" class="rm-btn rm-btn-o">تسوّق كل الماركات</button>
+      </div>
+      <div class="rm-flag" aria-hidden="true"><i></i><i></i><i></i></div>
+    </footer>
+  </div>
+
+  <!-- product sheet -->
+  <sc-if value="{{rmP.open}}" hint-placeholder-val="{{false}}">
+    <div class="rm-ov" onClick="{{rmClose}}">
+      <div class="rm-pd" role="dialog" aria-modal="true" aria-label="{{rmP.name}}" onClick="{{rmStop}}">
+        <button onClick="{{rmClose}}" class="rm-x" aria-label="إغلاق"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+        <div class="rm-pd-ph">
+          <sc-if value="{{rmP.hasPhoto}}" hint-placeholder-val="{{true}}"><span class="pimg {{rmP.shc}}" style="background-position: {{rmP.pos}}"></span></sc-if>
+          <sc-if value="{{rmP.noPhoto}}" hint-placeholder-val="{{false}}"><span class="rm-noph"><svg width="64" height="50" viewBox="0 0 36 28" aria-hidden="true"><path d="M3 24 1 6l9 8 8-13 8 13 9-8-2 18z" fill="#F2C230" stroke="#B8860B" stroke-width="1" stroke-linejoin="round"></path></svg><span>{{rmP.cat}}</span></span></sc-if>
+          <span class="rm-pd-tag">ROMEO · ITALY</span>
+        </div>
+        <div class="rm-pd-in">
+          <span class="rm-pd-cat">{{rmP.cat}}</span>
+          <h3>{{rmP.name}}</h3>
+          <sc-if value="{{rmP.hasSku}}" hint-placeholder-val="{{true}}"><span class="rm-pd-sku">الموديل <b>{{rmP.sku}}</b></span></sc-if>
+          <div class="rm-pd-pr">
+            <b>{{rmP.price}}</b>
+            <sc-if value="{{rmP.showOld}}" hint-placeholder-val="{{false}}"><s>{{rmP.old}}</s></sc-if>
+          </div>
+          <span class="rm-pd-st {{rmP.stCls}}">{{rmP.stTxt}}</span>
+          <sc-if value="{{rmP.hasSpecs}}" hint-placeholder-val="{{false}}">
+            <ul class="rm-pd-sp">
+              <sc-for list="{{rmP.specs}}" as="sp" hint-placeholder-count="3"><li>{{sp.t}}</li></sc-for>
+            </ul>
+          </sc-if>
+          <sc-if value="{{rmP.inStock}}" hint-placeholder-val="{{true}}">
+            <div class="rm-pd-buy">
+              <div class="rm-qty">
+                <button onClick="{{rmQtyUp}}" aria-label="زيادة">+</button><span>{{rmP.qty}}</span><button onClick="{{rmQtyDn}}" aria-label="إنقاص">−</button>
+              </div>
+              <button onClick="{{rmP.add}}" class="rm-btn rm-btn-r rm-grow">أضف إلى السلة</button>
+              <button onClick="{{rmP.buy}}" class="rm-btn rm-btn-d">اشترِ الآن</button>
+            </div>
+          </sc-if>
+          <sc-if value="{{rmP.oos}}" hint-placeholder-val="{{false}}">
+            <button onClick="{{rmP.notify}}" class="rm-btn rm-btn-o rm-grow">أعلمني عند التوفر</button>
+          </sc-if>
+          <span class="rm-pd-note">ضمان روميو الرسمي · توصيل لكل العراق · الدفع عند الاستلام</span>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{hasToast}}" hint-placeholder-val="{{false}}">
+    <div role="status" class="rm-toast">{{toast}}</div>
+  </sc-if>
+</div>
+</sc-if>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#FE6E00","options":["#FE6E00","#D9B45F","#FF5900","#000000"]},"startAsDealer":{"editor":"boolean","default":false},"exclusiveBrands":{"editor":"text","default":""},"demoOffers":{"editor":"boolean","default":true},"$preview":{"width":1440,"height":900}}'>
 /* computers and tablets get the wide layout, phones the phone layout */
+
+/* ===== ROMEO world: settings come from the dashboard (saved in this browser under nb-romeo) ===== */
+var RM_KEY = 'nb-romeo';
+var RM_DEF = {
+  on: true,
+  tag: 'جودة إيطالية بين إيديك',
+  title: 'روميو إيطاليا',
+  heroSub: 'أجهزة منزلية بتصميم إيطالي، أداء يعيش وضمان حقيقي — حصريًا لدى نسيم البصرة الذهبية في العراق.',
+  story: 'روميو وُلدت من فكرة بسيطة: جهاز يعيش ويه العائلة سنين، بتصميم أنيق وسعر منطقي.\nاخترنا روميو علامة خاصة لنسيم البصرة الذهبية، ونتابع كل جهاز من المصنع لحد ما يوصل لبيتك، ومعه ضمان وصيانة وقطع غيار متوفرة بالبصرة.',
+  warranty: 'ضمان سنتين على أجهزة روميو',
+  service: '9647726666205',
+  sections: [
+    { key: 'vision', lat: 'VISIONE', name: 'روميو فيجن', sub: 'شاشات ذكية بألوان حقيقية', cats: ['تلفزيون TV'], on: true },
+    { key: 'cucina', lat: 'CUCINA', name: 'روميو كوتشينا', sub: 'مطبخك بلمسة إيطالية', cats: ['مطبخيات'], on: true },
+    { key: 'fresco', lat: 'FRESCO', name: 'روميو فريسكو', sub: 'تبريد يحفظ الطعم', cats: ['ثلاجات', 'مجمدات', 'عارضه زجاج'], on: true },
+    { key: 'pulito', lat: 'PULITO', name: 'روميو بوليتو', sub: 'غسيل بعناية', cats: ['غسالات'], on: true },
+    { key: 'caldo', lat: 'CALDO', name: 'روميو كالدو', sub: 'دفء الشتاء لكل البيت', cats: ['دفايات'], on: true },
+    { key: 'forno', lat: 'FORNO', name: 'روميو فورنو', sub: 'أفران وميكرويف', cats: ['أفران', 'ميكرويف'], on: true },
+    { key: 'casa', lat: 'CASA', name: 'روميو كازا', sub: 'عناية يومية بالبيت', cats: ['مكوى', 'مكانس'], on: true }
+  ],
+  featured: [],
+  hidden: []
+};
+function rmLoad() {
+  var o = null;
+  try { o = JSON.parse(localStorage.getItem(RM_KEY) || 'null'); } catch (e) { o = null; }
+  var r = Object.assign({}, RM_DEF, o || {});
+  if (!Array.isArray(r.sections) || !r.sections.length) r.sections = RM_DEF.sections;
+  r.featured = Array.isArray(r.featured) ? r.featured : [];
+  r.hidden = Array.isArray(r.hidden) ? r.hidden : [];
+  return r;
+}
+
 function WIDE() { try { return window.innerWidth >= 1024 || (window.innerWidth >= 768 && window.innerHeight >= 600); } catch (e) { return false; } }
 var IMG = {
   fridge: 'assets/3ab32dcfbaa1ea4fc8a5b8ed610dfdc3.svg',
@@ -3948,6 +4421,10 @@ class Component extends DCLogic {
     this.state.wide = WIDE();
   }
   componentDidMount() {
+    if (location.hash === '#romeo' && rmLoad().on) this.setState({ screen: 'romeo' });
+    this._rmHash = () => { if (location.hash === '#romeo' && this.state.screen !== 'romeo') this.setState({ screen: 'romeo' }); };
+    window.addEventListener('hashchange', this._rmHash);
+    window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && this.state.rmPid) this.setState({ rmPid: 0 }); });
     this.startAuto();
     fetch(DATA_URL).then(function (r) { return r.json(); }).then((data) => {
       var products = data.products.map(function (p) {
@@ -4019,6 +4496,19 @@ class Component extends DCLogic {
         el.scrollLeft = getComputedStyle(el).direction === 'rtl' ? -pos : pos;
       }
     }, 28);
+  }
+  /* entering the Romeo brand anywhere in the store opens the Romeo world */
+  setState(p, cb) {
+    if (p && typeof p === 'object') {
+      if (p.fb === 'Romeo' && rmLoad().on) p = Object.assign({}, p, { fb: '', screen: 'romeo', rmPid: 0 });
+      if (p.screen) {
+        try {
+          if (p.screen === 'romeo') { if (location.hash !== '#romeo') history.replaceState(null, '', '#romeo'); }
+          else if (location.hash === '#romeo') history.replaceState(null, '', location.pathname + location.search);
+        } catch (e) {}
+      }
+    }
+    return super.setState(p, cb);
   }
   showToast(t) {
     clearTimeout(this.toastT);
@@ -4819,7 +5309,7 @@ class Component extends DCLogic {
       var on = c.id === s.cat;
       return { label: c.label, k: c.k || '', pressed: on ? 'true' : 'false', bg: on ? '#f3f3f7' : 'transparent', fw: on ? '700' : '500', pick: catPick(c.id) };
     });
-    var megaBrands = brandTiles.slice(0, 16).map(function (b) { return { word: b.word, go: function () { blurA(); b.go(); self.setState({ screen: 'home', mmOff: true }); } }; });
+    var megaBrands = brandTiles.slice(0, 16).map(function (b) { return { word: b.word, go: function () { blurA(); b.go(); self.setState({ mmOff: true }); } }; });
     var megaArt = sq(FEED_ART.tv) || { src: '', alt: '', go: function () {} };
     /* category rails on the home page */
     var rails = ['ثلاجات', 'تكييف', 'تلفزيون TV', 'غسالات'].filter(function (id) { return catLabel[id]; }).map(function (id, i) {
@@ -4850,8 +5340,71 @@ class Component extends DCLogic {
     var ACC_ICO = { 'طلباتي وفواتيري': 'M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10', 'الدفع والبطاقات': 'M3 6h18v12H3zM3 10h18M7 15h4', 'كوبوناتي': 'M20 12l-8 8-9-9V3h8zM7.5 7.5h.01', 'عناويني': 'M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11zM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z', 'بياناتي': 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c1.5-4 4.5-6 8-6s6.5 2 8 6' };
     var meNav = (me.tabs || []).map(function (t) { return Object.assign({}, t, { d: ACC_ICO[t.label] || 'M4 12h16', sbg: t.pressed === 'true' ? '#f3f3f7' : 'transparent' }); });
     var nV = function (k) { return function (e) { if (e && e.stopPropagation) e.stopPropagation(); var n = (thumbs || []).length || 1; self.setState({ vi: (s.vi + k + n) % n }); }; };
-    var dOut = {
-      wideView: !!s.wide, phoneView: !s.wide,
+    /* ===== ROMEO world ===== */
+    var RM = rmLoad();
+    var rmAll = PRODUCTS.filter(function (x) { return x.brand === 'Romeo' && RM.hidden.indexOf(x.id) < 0; });
+    rmAll.sort(function (a, b) { return (a.oos - b.oos) || ((b.im ? 1 : 0) - (a.im ? 1 : 0)); });
+    var rmPrice = function (x) { return s.dealer ? x.dealer : x.retail; };
+    var rmCard = function (x) {
+      var ph = photo(x.im), off = !s.dealer && x.old > x.retail;
+      return { id: x.id, name: x.name, sku: x.sku, hasSku: !!x.sku, cat: catLabel[x.cat] || x.cat,
+        price: fmt(rmPrice(x)), old: off ? fmt(x.old) : '', showOld: off, showDisc: off, disc: off ? '-' + Math.round((1 - x.retail / x.old) * 100) + '%' : '',
+        oos: !!x.oos, inStock: !x.oos, cls: x.oos ? 'oos' : '', hasPhoto: ph.hasPhoto, noPhoto: !ph.hasPhoto, shc: ph.shc, pos: ph.pos,
+        open: function () { self.setState({ rmPid: x.id, rmQty: 1 }); },
+        add: function () { self.addToCart(x.id, 1); } };
+    };
+    var rmJump = function (id) { return function () { var el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; };
+    var rmSecs = RM.sections.filter(function (sc) { return sc.on !== false; }).map(function (sc, i) {
+      var items = rmAll.filter(function (x) { return (sc.cats || []).indexOf(x.cat) >= 0; });
+      var cov = items.filter(function (x) { return x.im; })[0], cp = cov ? photo(cov.im) : null;
+      return { id: 'rm-sec-' + (sc.key || i), lat: sc.lat || '', name: sc.name, sub: sc.sub || '', n: items.length, count: items.length + ' منتج',
+        items: items.map(rmCard), jump: rmJump('rm-sec-' + (sc.key || i)), hasCover: !!cp, noCover: !cp, shc: cp ? cp.shc : '', pos: cp ? cp.pos : '' };
+    }).filter(function (sc) { return sc.n > 0; });
+    var rmFeatRaw = RM.featured.length ? RM.featured.map(function (id) { return rmAll.find(function (x) { return x.id === id; }); }).filter(Boolean)
+      : rmAll.filter(function (x) { return !x.oos && x.im; }).slice(0, 8);
+    var rmShowRaw = rmFeatRaw.filter(function (x) { return x.im; }).concat(rmAll.filter(function (x) { return x.im; })).filter(function (x, i, a) { return a.indexOf(x) === i; }).slice(0, 3);
+    var rmSel = s.rmPid ? rmAll.find(function (x) { return x.id === s.rmPid; }) : null;
+    var rmPv = { open: false };
+    if (rmSel) {
+      var rc = rmCard(rmSel), rq = s.rmQty || 1;
+      var rsp = (rmSel.specs || []).map(function (o) { return { t: String(o.t || '').replace(/^[^0-9A-Za-z؀-ۿ]+/, '').replace(/\s+/g, ' ').trim() }; })
+        .filter(function (o) { return o.t && !/[:：]$/.test(o.t); }).slice(0, 12);
+      rmPv = Object.assign(rc, { open: true, qty: rq, specs: rsp, hasSpecs: rsp.length > 0,
+        stTxt: rmSel.oos ? 'غير متوفر حاليًا — يتوفر قريبًا' : '✓ متوفر — يوصلك خلال يوم داخل البصرة', stCls: rmSel.oos ? 'no' : 'ok',
+        add: function () { self.addToCart(rmSel.id, rq); },
+        buy: function () { self.addToCart(rmSel.id, rq); self.setState({ rmPid: 0 }); self.go('cart'); },
+        notify: function () { self.showToast('سنرسل لك على واتساب أول ما يتوفر'); } });
+    }
+    var rmOut = {
+      rmView: s.screen === 'romeo', rm: RM, rmSecs: rmSecs, rmFeat: rmFeatRaw.map(rmCard), rmHasFeat: rmFeatRaw.length > 0,
+      rmShow: rmShowRaw.map(function (x, i) { var c = rmCard(x); c.cls = 's' + i; return c; }),
+      rmStats: [{ v: rmAll.length, t: 'منتج روميو' }, { v: rmSecs.length, t: 'مجموعات' }, { v: '٢', t: 'سنة ضمان' }],
+      rmWhy: [
+        { t: 'تصميم إيطالي', s: 'خطوط أنيقة وألوان تليق ببيتك.', d: 'M3 21l3-9 6-9 6 9 3 9M6 12h12' },
+        { t: 'ضمان حقيقي', s: RM.warranty + ' مع مركز صيانة بالبصرة.', d: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM8.5 12l2.5 2.5 4.5-5' },
+        { t: 'قطع غيار متوفرة', s: 'نخزن قطع روميو حتى ما يوكف جهازك.', d: 'M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z' },
+        { t: 'سعر الوكيل', s: 'من المصنع لبيتك بدون وسطاء.', d: 'M20 12l-8 8-9-9V3h8zM7.5 7.5h.01' }
+      ],
+      rmFaq: [
+        { q: 'شنو هي روميو؟', a: 'روميو علامة أجهزة منزلية بتصميم إيطالي، متوفرة حصريًا لدى شركة نسيم البصرة الذهبية في العراق.' },
+        { q: 'شكد مدة الضمان؟', a: RM.warranty + '. سجّل جهازك على واتساب بعد الاستلام حتى يتفعل الضمان.' },
+        { q: 'وين أصلّح جهاز روميو؟', a: 'تواصل ويانا على واتساب ونرتبلك موعد مع مركز الصيانة المعتمد، أو نستلم الجهاز من بيتك داخل البصرة.' },
+        { q: 'تتوفر قطع غيار؟', a: 'إي، قطع الغيار الأساسية لأجهزة روميو متوفرة عدنا بالبصرة.' },
+        { q: 'شلون أدفع؟', a: 'نقدًا عند الاستلام، أو Qi Card، زين كاش، FastPay.' }
+      ],
+      rmWarLink: 'https://wa.me/' + String(RM.service || '').replace(/\D/g, '') + '?text=' + encodeURIComponent('مرحبا، أريد أسجل ضمان جهاز روميو'),
+      rmP: rmPv,
+      rmBack: function () { self.setState({ screen: 'home', rmPid: 0, cat: 'all', fb: '' }); },
+      rmTop: function () { var el = document.querySelector('.rm-main'); if (el) el.scrollTo({ top: 0, behavior: 'smooth' }); },
+      rmShop: function () { var el = document.querySelector('.rm-cols'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' }); },
+      rmStoryGo: rmJump('rm-story'),
+      rmClose: function () { self.setState({ rmPid: 0 }); },
+      rmStop: function (e) { if (e && e.stopPropagation) e.stopPropagation(); },
+      rmQtyUp: function () { self.setState({ rmQty: (s.rmQty || 1) + 1 }); },
+      rmQtyDn: function () { self.setState({ rmQty: Math.max(1, (s.rmQty || 1) - 1) }); }
+    };
+    var dOut = Object.assign(rmOut, {
+      wideView: !!s.wide && s.screen !== 'romeo', phoneView: !s.wide && s.screen !== 'romeo',
       zoomMove: function (e) { var el = e.currentTarget, r = el.getBoundingClientRect(); el.style.setProperty('--zx', ((e.clientX - r.left) / r.width * 100) + '%'); el.style.setProperty('--zy', ((e.clientY - r.top) / r.height * 100) + '%'); },
       openLb: function () { self.setState({ lb: true }); }, closeLb: function () { self.setState({ lb: false }); },
       stopEv: function (e) { if (e && e.stopPropagation) e.stopPropagation(); },
@@ -4900,7 +5453,7 @@ class Component extends DCLogic {
       offerCards5: offerCards.slice(0, 5), brandGrid: brandTiles.slice(0, Math.max(6, Math.floor(brandTiles.length / 6) * 6)), simGrid: sims.slice(0, 6),
       mmCls: s.mmOff ? 'off' : '', mmReset: function () { if (self.state.mmOff) self.setState({ mmOff: false }); },
       wAccTop: me0 ? 'أهلًا' : 'تسجيل الدخول', wAccName: me0 ? String(me0.name || '').split(' ')[0] : 'حسابي'
-    };
+    });
     return Object.assign(dOut, {
       accent: accent,
       dealer: d,

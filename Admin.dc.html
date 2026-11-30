@@ -405,6 +405,95 @@ input,select{font-family:inherit}
     </sc-if>
 
     <!-- ============ BANNERS & OFFERS ============ -->
+    <!-- ============ ROMEO PAGE ============ -->
+    <sc-if value="{{isRomeo}}" hint-placeholder-val="{{false}}">
+      <div class="adm-sec" style="display: flex; flex-direction: column; gap: 14px">
+
+        <div style="border-radius: 18px; overflow: hidden; background: linear-gradient(135deg, #E8343A, #A3141B); color: #ffffff">
+          <div style="display: flex; height: 4px"><i style="flex: 1; background: #138A43"></i><i style="flex: 1; background: #ffffff"></i><i style="flex: 1; background: #D7262B"></i></div>
+          <div style="padding: 16px; display: flex; flex-direction: column; gap: 12px">
+            <div style="display: flex; align-items: center; gap: 12px">
+              <span style="flex: none; width: 74px; height: 52px; border-radius: 12px; background: #FBF7F0; display: flex; align-items: center; justify-content: center; padding: 5px; box-sizing: border-box"><img src="assets/romeo-logo.png" alt="Romeo" style="max-width: 100%; max-height: 100%"></span>
+              <span style="flex: 1; display: flex; flex-direction: column; gap: 2px">
+                <b style="font-size: 16px">صفحة روميو الخاصة</b>
+                <span style="font-size: 12px; color: rgba(255,255,255,0.8)">{{rmA.summary}}</span>
+              </span>
+              <button onClick="{{rmA.toggleOn}}" aria-pressed="{{rmA.onPressed}}" aria-label="تشغيل صفحة روميو" style="flex: none; width: 52px; height: 32px; border-radius: 16px; border: none; background: {{rmA.onTrack}}; padding: 3px; display: flex; justify-content: {{rmA.onJust}}">
+                <span style="width: 26px; height: 26px; border-radius: 13px; background: #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,0.2)"></span>
+              </button>
+            </div>
+            <span style="font-size: 12px; line-height: 1.7; color: rgba(255,255,255,0.85)">{{rmA.onTxt}} — كل تعديل هنا يُحفظ تلقائيًا ويظهر بالصفحة أول ما تفتحها.</span>
+            <div style="display: flex; gap: 8px">
+              <a href="./#romeo" target="_blank" rel="noopener noreferrer" style="flex: 1; height: 42px; border-radius: 12px; background: #ffffff; color: #A3141B; font-size: 14px; font-weight: 700; text-decoration: none; display: flex; align-items: center; justify-content: center">معاينة صفحة روميو ↗</a>
+              <button onClick="{{rmA.reset}}" style="flex: none; height: 42px; padding: 0 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.5); background: transparent; color: #ffffff; font-size: 13px; font-weight: 600">إرجاع الافتراضي</button>
+            </div>
+          </div>
+        </div>
+
+        <div style="background: #ffffff; border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+          <b style="font-size: 15px">نصوص الصفحة</b>
+          <sc-for list="{{rmA.fields}}" as="fd" hint-placeholder-count="4">
+            <label style="display: flex; flex-direction: column; gap: 5px; font-size: 12px; font-weight: 600; color: #60646c">{{fd.label}}
+              <sc-if value="{{fd.short}}" hint-placeholder-val="{{true}}">
+                <input value="{{fd.value}}" onChange="{{fd.set}}" style="height: 42px; border-radius: 10px; border: 1px solid #d9dae1; padding: 0 12px; font-size: 14px; color: #000000; font-family: inherit">
+              </sc-if>
+              <sc-if value="{{fd.long}}" hint-placeholder-val="{{false}}">
+                <textarea value="{{fd.value}}" onChange="{{fd.set}}" rows="4" style="border-radius: 10px; border: 1px solid #d9dae1; padding: 10px 12px; font-size: 14px; line-height: 1.7; color: #000000; font-family: inherit; resize: vertical"></textarea>
+              </sc-if>
+            </label>
+          </sc-for>
+        </div>
+
+        <div style="background: #ffffff; border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+          <b style="font-size: 15px">مجموعات روميو (الأقسام الخاصة)</b>
+          <span style="font-size: 12px; color: #6f737b; line-height: 1.6">سمِّ كل مجموعة واختار الأقسام اللي تدخل بيها. المجموعة الفارغة ما تظهر بالصفحة.</span>
+          <sc-for list="{{rmA.secs}}" as="sc" hint-placeholder-count="3">
+            <div style="border: 1px solid #ececf1; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 8px; opacity: {{sc.op}}">
+              <div style="display: flex; align-items: center; gap: 8px">
+                <input value="{{sc.lat}}" onChange="{{sc.setLat}}" aria-label="الاسم الإيطالي" style="width: 110px; height: 36px; border-radius: 9px; border: 1px solid #d9dae1; padding: 0 10px; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; direction: ltr; color: #D7262B; font-family: inherit">
+                <input value="{{sc.name}}" onChange="{{sc.setName}}" aria-label="اسم المجموعة" style="flex: 1; min-width: 0; height: 36px; border-radius: 9px; border: 1px solid #d9dae1; padding: 0 10px; font-size: 14px; font-weight: 600; font-family: inherit">
+                <button onClick="{{sc.toggle}}" aria-pressed="{{sc.pressed}}" aria-label="إظهار المجموعة" style="flex: none; width: 46px; height: 28px; border-radius: 14px; border: none; background: {{sc.track}}; padding: 3px; display: flex; justify-content: {{sc.just}}">
+                  <span style="width: 22px; height: 22px; border-radius: 11px; background: #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,0.2)"></span>
+                </button>
+              </div>
+              <input value="{{sc.sub}}" onChange="{{sc.setSub}}" aria-label="وصف قصير" placeholder="وصف قصير" style="height: 36px; border-radius: 9px; border: 1px solid #d9dae1; padding: 0 10px; font-size: 13px; font-family: inherit">
+              <div style="display: flex; flex-wrap: wrap; gap: 6px">
+                <sc-for list="{{sc.cats}}" as="ct" hint-placeholder-count="4">
+                  <button onClick="{{ct.pick}}" aria-pressed="{{ct.pressed}}" style="height: 30px; padding: 0 10px; border-radius: 8px; border: 1px solid {{ct.border}}; background: {{ct.bg}}; color: {{ct.fg}}; font-size: 12px; font-weight: 600">{{ct.label}}</button>
+                </sc-for>
+              </div>
+              <span style="font-size: 11px; color: #6f737b">{{sc.count}}</span>
+            </div>
+          </sc-for>
+        </div>
+
+        <div style="background: #ffffff; border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+            <b style="font-size: 15px">منتجات روميو</b>
+            <span style="font-size: 12px; color: #6f737b">{{rmA.prodSum}}</span>
+          </div>
+          <span style="font-size: 12px; color: #6f737b; line-height: 1.6">★ يحط المنتج بـ«مختارات روميو» وواجهة الصفحة. والمفتاح يخفي المنتج من صفحة روميو بس، ويبقى بالمتجر.</span>
+          <input value="{{rmA.q}}" onChange="{{rmA.setQ}}" placeholder="ابحث باسم المنتج أو الموديل" aria-label="بحث منتجات روميو" style="height: 42px; border-radius: 10px; border: 1px solid #d9dae1; padding: 0 12px; font-size: 14px; font-family: inherit">
+        </div>
+        <sc-for list="{{rmA.prods}}" as="rp" hint-placeholder-count="5">
+          <div class="adm-card" style="background: #ffffff; border-radius: 14px; padding: 10px; display: flex; align-items: center; gap: 10px; opacity: {{rp.op}}">
+            <span style="flex: none; width: 56px; height: 56px; border-radius: 10px; border: 1px solid #ececf1; background: #ffffff; display: flex; align-items: center; justify-content: center; overflow: hidden">
+              <sc-if value="{{rp.hasThumb}}" hint-placeholder-val="{{true}}"><img src="{{rp.thumb}}" alt="" style="width: 52px; height: 52px; object-fit: contain"></sc-if>
+              <sc-if value="{{rp.noThumb}}" hint-placeholder-val="{{false}}"><span style="font-size: 10px; color: #b9bbc6">بدون صورة</span></sc-if>
+            </span>
+            <span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+              <b style="font-size: 13px; line-height: 1.4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{rp.name}}</b>
+              <span style="font-size: 11px; color: #6f737b">{{rp.meta}}</span>
+            </span>
+            <button onClick="{{rp.star}}" aria-pressed="{{rp.starPressed}}" aria-label="مميز في صفحة روميو" style="flex: none; width: 36px; height: 36px; border-radius: 18px; border: 1px solid {{rp.starBorder}}; background: {{rp.starBg}}; color: {{rp.starFg}}; font-size: 17px; line-height: 1">★</button>
+            <button onClick="{{rp.toggle}}" aria-pressed="{{rp.pressed}}" aria-label="إظهار بصفحة روميو" style="flex: none; width: 46px; height: 28px; border-radius: 14px; border: none; background: {{rp.track}}; padding: 3px; display: flex; justify-content: {{rp.just}}">
+              <span style="width: 22px; height: 22px; border-radius: 11px; background: #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,0.2)"></span>
+            </button>
+          </div>
+        </sc-for>
+      </div>
+    </sc-if>
+
     <sc-if value="{{isPromo}}" hint-placeholder-val="{{false}}">
       <div style="display: flex; flex-direction: column; gap: 16px">
         <div style="display: flex; flex-direction: column; gap: 10px">
@@ -2025,11 +2114,46 @@ function thumb(p) {
   return Object.assign(sprite(p ? p.im : null), { hasSrc: false, src: '' });
 }
 
+
+/* ===== ROMEO world: settings come from the dashboard (saved in this browser under nb-romeo) ===== */
+var RM_KEY = 'nb-romeo';
+var RM_DEF = {
+  on: true,
+  tag: 'جودة إيطالية بين إيديك',
+  title: 'روميو إيطاليا',
+  heroSub: 'أجهزة منزلية بتصميم إيطالي، أداء يعيش وضمان حقيقي — حصريًا لدى نسيم البصرة الذهبية في العراق.',
+  story: 'روميو وُلدت من فكرة بسيطة: جهاز يعيش ويه العائلة سنين، بتصميم أنيق وسعر منطقي.\nاخترنا روميو علامة خاصة لنسيم البصرة الذهبية، ونتابع كل جهاز من المصنع لحد ما يوصل لبيتك، ومعه ضمان وصيانة وقطع غيار متوفرة بالبصرة.',
+  warranty: 'ضمان سنتين على أجهزة روميو',
+  service: '9647726666205',
+  sections: [
+    { key: 'vision', lat: 'VISIONE', name: 'روميو فيجن', sub: 'شاشات ذكية بألوان حقيقية', cats: ['تلفزيون TV'], on: true },
+    { key: 'cucina', lat: 'CUCINA', name: 'روميو كوتشينا', sub: 'مطبخك بلمسة إيطالية', cats: ['مطبخيات'], on: true },
+    { key: 'fresco', lat: 'FRESCO', name: 'روميو فريسكو', sub: 'تبريد يحفظ الطعم', cats: ['ثلاجات', 'مجمدات', 'عارضه زجاج'], on: true },
+    { key: 'pulito', lat: 'PULITO', name: 'روميو بوليتو', sub: 'غسيل بعناية', cats: ['غسالات'], on: true },
+    { key: 'caldo', lat: 'CALDO', name: 'روميو كالدو', sub: 'دفء الشتاء لكل البيت', cats: ['دفايات'], on: true },
+    { key: 'forno', lat: 'FORNO', name: 'روميو فورنو', sub: 'أفران وميكرويف', cats: ['أفران', 'ميكرويف'], on: true },
+    { key: 'casa', lat: 'CASA', name: 'روميو كازا', sub: 'عناية يومية بالبيت', cats: ['مكوى', 'مكانس'], on: true }
+  ],
+  featured: [],
+  hidden: []
+};
+function rmLoad() {
+  var o = null;
+  try { o = JSON.parse(localStorage.getItem(RM_KEY) || 'null'); } catch (e) { o = null; }
+  var r = Object.assign({}, RM_DEF, o || {});
+  if (!Array.isArray(r.sections) || !r.sections.length) r.sections = RM_DEF.sections;
+  r.featured = Array.isArray(r.featured) ? r.featured : [];
+  r.hidden = Array.isArray(r.hidden) ? r.hidden : [];
+  return r;
+}
+
+function rmSave(o) { try { localStorage.setItem(RM_KEY, JSON.stringify(o)); return true; } catch (e) { return false; } }
+
 class Component extends DCLogic {
   constructor(props) {
     super(props);
     this.state = {
-      tab: 'stock', filter: -1, cats: [], peOpen: false, pe: Object.assign({}, PE_EMPTY), toast: '',
+      tab: 'stock', rm: rmLoad(), rmQ: '', filter: -1, cats: [], peOpen: false, pe: Object.assign({}, PE_EMPTY), toast: '',
       f: { name: '', retail: '', dealer: '', stock: '' },
       products: [], loaded: false, sq: '', lim: 30, dq: '',
       orders: [], customers: [], dpay: [], okind: 'all', cf: 'all', cq: '', coupons: COUPONS0.slice(),
@@ -2112,7 +2236,7 @@ class Component extends DCLogic {
   renderVals() {
     var s = this.state, self = this;
     var accent = this.props.accent ?? '#FE6E00';
-    var tabsDef = [['overview', 'نظرة عامة'], ['customers', 'حسابات الزبائن'], ['orders', 'الطلبات'], ['coupons', 'الكوبونات'], ['stock', 'المخزن'], ['cats', 'الأقسام'], ['brands', 'الماركات'], ['promo', 'البنرات والعروض'], ['dealers', 'التجار']];
+    var tabsDef = [['overview', 'نظرة عامة'], ['customers', 'حسابات الزبائن'], ['orders', 'الطلبات'], ['coupons', 'الكوبونات'], ['stock', 'المخزن'], ['cats', 'الأقسام'], ['brands', 'الماركات'], ['romeo', 'صفحة روميو'], ['promo', 'البنرات والعروض'], ['dealers', 'التجار']];
     var tabs = tabsDef.map(function (t) {
       var on = t[0] === s.tab;
       return { label: t[1], sel: on ? 'true' : 'false', fg: on ? '#ffffff' : '#8b8d98', line: on ? '#fbbf24' : 'transparent', pick: function () { self.setState({ tab: t[0] }); } };
@@ -2950,7 +3074,50 @@ class Component extends DCLogic {
     });
 
     var f = s.f;
-    return {
+    /* ===== صفحة روميو ===== */
+    var RMa = s.rm || rmLoad();
+    var rmPut = function (patch) { var n = Object.assign({}, RMa, patch); rmSave(n); self.setState({ rm: n }); };
+    var rmProdsAll = s.products.filter(function (p) { return p.brand === 'Romeo'; });
+    var rmCatsAll = []; rmProdsAll.forEach(function (p) { if (rmCatsAll.indexOf(p.catName) < 0) rmCatsAll.push(p.catName); });
+    var rmQ = String(s.rmQ || '').trim().toLowerCase();
+    var tg = function (on) { return { track: on ? '#000000' : '#d9dae1', just: on ? 'flex-start' : 'flex-end', pressed: on ? 'true' : 'false' }; };
+    var rmField = function (key, label, long) { return { label: label, value: RMa[key] || '', short: !long, long: !!long,
+      set: function (e) { var o = {}; o[key] = e.target.value; rmPut(o); } }; };
+    var rmA = {
+      summary: rmProdsAll.length + ' منتج · ' + RMa.featured.length + ' مميز · ' + RMa.hidden.length + ' مخفي',
+      onPressed: RMa.on ? 'true' : 'false', onTrack: RMa.on ? '#138A43' : 'rgba(255,255,255,0.35)', onJust: RMa.on ? 'flex-start' : 'flex-end',
+      onTxt: RMa.on ? 'الصفحة شغالة: أي زبون يدخل على ماركة روميو تفتحله صفحة روميو الخاصة' : 'الصفحة متوقفة: ماركة روميو تظهر كفلتر عادي بالمتجر',
+      toggleOn: function () { rmPut({ on: !RMa.on }); self.toast(RMa.on ? 'أُوقفت صفحة روميو' : 'شُغّلت صفحة روميو'); },
+      reset: function () { var d = JSON.parse(JSON.stringify(RM_DEF)); rmSave(d); self.setState({ rm: d }); self.toast('رجعت إعدادات روميو للافتراضي'); },
+      fields: [rmField('tag', 'الشعار الصغير فوق العنوان'), rmField('title', 'العنوان بالعربي'), rmField('heroSub', 'الجملة التعريفية', true),
+        rmField('story', 'قصة روميو', true), rmField('warranty', 'نص الضمان'), rmField('service', 'رقم واتساب الضمان والصيانة')],
+      secs: RMa.sections.map(function (sc, i) {
+        var put = function (patch) { var l = RMa.sections.map(function (x, j) { return j === i ? Object.assign({}, x, patch) : x; }); rmPut({ sections: l }); };
+        var on = sc.on !== false, t = tg(on);
+        var n = rmProdsAll.filter(function (p) { return (sc.cats || []).indexOf(p.catName) >= 0; }).length;
+        return { lat: sc.lat || '', name: sc.name || '', sub: sc.sub || '', op: on ? '1' : '0.55', track: t.track, just: t.just, pressed: t.pressed,
+          count: n ? n + ' منتج بهذي المجموعة' : 'فارغة — اختار قسم حتى تظهر',
+          setLat: function (e) { put({ lat: e.target.value.toUpperCase() }); }, setName: function (e) { put({ name: e.target.value }); }, setSub: function (e) { put({ sub: e.target.value }); },
+          toggle: function () { put({ on: !on }); },
+          cats: rmCatsAll.map(function (c) {
+            var has = (sc.cats || []).indexOf(c) >= 0;
+            return { label: c, pressed: has ? 'true' : 'false', border: has ? '#D7262B' : '#d9dae1', bg: has ? '#FDECEC' : '#ffffff', fg: has ? '#A3141B' : '#60646c',
+              pick: function () { put({ cats: has ? sc.cats.filter(function (x) { return x !== c; }) : (sc.cats || []).concat([c]) }); } };
+          }) };
+      }),
+      q: s.rmQ || '', setQ: function (e) { self.setState({ rmQ: e.target.value }); },
+      prodSum: rmProdsAll.length - RMa.hidden.length + ' ظاهر من ' + rmProdsAll.length,
+      prods: rmProdsAll.filter(function (p) { return !rmQ || (p.name + ' ' + p.sku).toLowerCase().indexOf(rmQ) >= 0; }).map(function (p) {
+        var vis = RMa.hidden.indexOf(p.id) < 0, star = RMa.featured.indexOf(p.id) >= 0, t = tg(vis);
+        return { name: p.name, meta: p.catName + (p.sku ? ' · ' + p.sku : '') + ' · ' + p.retail.toLocaleString('en-US') + ' د.ع' + (p.oos ? ' · نافد' : ''),
+          hasThumb: !!p.im, noThumb: !p.im, thumb: p.im ? 'assets/p/' + p.im[0] + '-' + p.im[1] + '.webp' : '', op: vis ? '1' : '0.5',
+          track: t.track, just: t.just, pressed: t.pressed,
+          starPressed: star ? 'true' : 'false', starBg: star ? '#F2C230' : '#ffffff', starFg: star ? '#5a3d00' : '#b9bbc6', starBorder: star ? '#E8B21A' : '#d9dae1',
+          star: function () { rmPut({ featured: star ? RMa.featured.filter(function (x) { return x !== p.id; }) : RMa.featured.concat([p.id]) }); },
+          toggle: function () { rmPut({ hidden: vis ? RMa.hidden.concat([p.id]) : RMa.hidden.filter(function (x) { return x !== p.id; }) }); } };
+      })
+    };
+    return Object.assign({ rmA: rmA, isRomeo: s.tab === 'romeo' }, {
       accent: accent, tabs: tabs,
       isOverview: s.tab === 'overview', isStock: s.tab === 'stock', isOrders: s.tab === 'orders', isPromo: s.tab === 'promo', isDealers: s.tab === 'dealers',
       newCount: s.orders.filter(function (o) { return o.s === 0; }).length,
@@ -3080,7 +3247,7 @@ class Component extends DCLogic {
       dlf: dlf, saveDl: saveDl,
       hasCred: !!s.cred, cred: s.cred || { name: '', user: '', pw: '', wa: '#' }, closeCred: function () { self.setState({ cred: null }); },
       hasToast: !!s.toast, toast: s.toast
-    };
+    });
   }
 }
 </script>
