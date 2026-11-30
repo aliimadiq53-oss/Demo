@@ -2119,6 +2119,7 @@ function thumb(p) {
 var RM_KEY = 'nb-romeo';
 var RM_DEF = {
   on: true,
+  ribbon: 'أنت الآن في متجر روميو الرسمي — صفحة خاصة بمنتجات روميو فقط · الموزّع الحصري: نسيم البصرة الذهبية',
   tag: 'جودة إيطالية بين إيديك',
   title: 'روميو إيطاليا',
   heroSub: 'أجهزة منزلية بتصميم إيطالي، أداء يعيش وضمان حقيقي — حصريًا لدى نسيم البصرة الذهبية في العراق.',
@@ -3089,7 +3090,7 @@ class Component extends DCLogic {
       onTxt: RMa.on ? 'الصفحة شغالة: أي زبون يدخل على ماركة روميو تفتحله صفحة روميو الخاصة' : 'الصفحة متوقفة: ماركة روميو تظهر كفلتر عادي بالمتجر',
       toggleOn: function () { rmPut({ on: !RMa.on }); self.toast(RMa.on ? 'أُوقفت صفحة روميو' : 'شُغّلت صفحة روميو'); },
       reset: function () { var d = JSON.parse(JSON.stringify(RM_DEF)); rmSave(d); self.setState({ rm: d }); self.toast('رجعت إعدادات روميو للافتراضي'); },
-      fields: [rmField('tag', 'الشعار الصغير فوق العنوان'), rmField('title', 'العنوان بالعربي'), rmField('heroSub', 'الجملة التعريفية', true),
+      fields: [rmField('ribbon', 'الشريط الذهبي أعلى الصفحة'), rmField('tag', 'الشعار الصغير فوق العنوان'), rmField('title', 'العنوان بالعربي'), rmField('heroSub', 'الجملة التعريفية', true),
         rmField('story', 'قصة روميو', true), rmField('warranty', 'نص الضمان'), rmField('service', 'رقم واتساب الضمان والصيانة')],
       secs: RMa.sections.map(function (sc, i) {
         var put = function (patch) { var l = RMa.sections.map(function (x, j) { return j === i ? Object.assign({}, x, patch) : x; }); rmPut({ sections: l }); };
